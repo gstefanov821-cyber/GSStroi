@@ -1,0 +1,153 @@
+# This <!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GIStroi – Довършителни ремонти</title>
+  <meta name="description" content="GIStroi – професионални довършителни ремонти: гипскартон, плочки, бани, шпакловка, боя, декоративни мазилки В и К. Безплатен оглед.">
+  <meta name="keywords" content="гипскартон, плочки, бани, шпакловка, боя, декоративни мазилки, ремонти, GIStroi">
+  <style>
+    body { font-family:'Arial',sans-serif; margin:0; padding:0; background:#f7f7f7; color:#333; }
+    a { text-decoration:none; color:inherit; }
+
+    header { background:#2c3e50; color:white; padding:30px 20px; text-align:center; position:relative; }
+    header h1 { margin:0; font-size:2.5em; }
+    nav { margin-top:15px; }
+    nav a { color:white; margin:0 15px; font-weight:bold; transition:0.3s; }
+    nav a:hover { color:#e67e22; }
+
+    .hero { background:#34495e; color:white; text-align:center; padding:80px 20px; }
+    .hero h2 { font-size:2em; margin-bottom:20px; }
+    .hero button { background:#e67e22; border:none; padding:15px 30px; font-size:1.1em; color:white; cursor:pointer; border-radius:5px; transition:0.3s; }
+    .hero button:hover { background:#d35400; }
+
+    section { padding:60px 20px; max-width:1200px; margin:auto; }
+    section h2 { text-align:center; margin-bottom:40px; color:#2c3e50; }
+
+    .services { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+    .service { background:white; flex:1 1 250px; padding:25px; border-radius:10px; box-shadow:0 4px 8px rgba(0,0,0,0.1); text-align:center; transition:0.3s; }
+    .service h3 { color:#e67e22; margin-bottom:15px; }
+    .service:hover { transform:translateY(-5px); }
+
+    .gallery { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+    .photo { flex:1 1 250px; border-radius:10px; overflow:hidden; box-shadow:0 4px 8px rgba(0,0,0,0.1); }
+    .photo img { width:100%; display:block; }
+
+    .contact-info { text-align:center; margin-bottom:30px; }
+    form { max-width:600px; margin:auto; display:flex; flex-direction:column; gap:15px; }
+    form input, form textarea { padding:12px; border-radius:5px; border:1px solid #ccc; font-size:1em; }
+    form button { background:#e67e22; border:none; padding:15px; color:white; font-size:1.1em; cursor:pointer; border-radius:5px; transition:0.3s; }
+    form button:hover { background:#d35400; }
+
+    iframe { width:100%; border:0; border-radius:10px; height:300px; box-shadow:0 4px 8px rgba(0,0,0,0.1); }
+
+    footer { background:#2c3e50; color:white; text-align:center; padding:30px 20px; margin-top:40px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>GIStroi</h1>
+  <nav>
+    <a href="#services">Услуги</a>
+    <a href="#gallery">Галерия</a>
+    <a href="#contact">Контакти</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Довършителни ремонти и декоративни мазилки В и К</h2>
+  <button onclick="window.location.href='#contact'">Безплатен оглед</button>
+</div>
+
+<section id="services">
+  <h2>Нашите услуги</h2>
+  <div class="services">
+    <div class="service">
+      <h3>Гипскартон</h3>
+      <p>Монтаж на окачени тавани и стени за дома и офиса.</p>
+    </div>
+    <div class="service">
+      <h3>Плочки и Бани</h3>
+      <p>Плочки на под и стени, цялостни ремонти на бани.</p>
+    </div>
+    <div class="service">
+      <h3>Шпакловка и Боя</h3>
+      <p>Шпакловка, грундиране и боядисване с висококачествени материали.</p>
+    </div>
+    <div class="service">
+      <h3>Декоративни мазилки В и К</h3>
+      <p>Венецианска мазилка и декоративни покрития за стилен интериор.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Галерия на проекти</h2>
+  <div class="gallery">
+    <div class="photo"><img src="https://via.placeholder.com/300x200?text=Проект+1" alt="Проект 1"></div>
+    <div class="photo"><img src="https://via.placeholder.com/300x200?text=Проект+2" alt="Проект 2"></div>
+    <div class="photo"><img src="https://via.placeholder.com/300x200?text=Проект+3" alt="Проект 3"></div>
+    <div class="photo"><img src="https://via.placeholder.com/300x200?text=Проект+4" alt="Проект 4"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Свържете се с нас</h2>
+  <div class="contact-info">
+    <p>Телефон: <strong>0888 123 456</strong></p>
+    <p>Имейл: <strong>info@gistroi.bg</strong></p>
+  </div>
+  <form>
+    <input type="text" placeholder="Вашето име" required>
+    <input type="email" placeholder="Вашият имейл" required>
+    <textarea placeholder="Съобщение" rows="5" required></textarea>
+    <button type="submit">Изпрати</button>
+  </form>
+  <h2>Намерете ни на картата</h2>
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2910.000000!2d23.000000!3d42.000000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40aa000000000000%3A0x0000000000000000!2sGIStroi!5e0!3m2!1sbg!2sbg!4v1610000000000!5m2!1sbg!2sbg" allowfullscreen="" loading="lazy"></iframe>
+</section>
+
+<footer>
+  <p>&copy; 2026 GIStroi – Довършителни ремонти. Всички права запазени.</p>
+  <p><a href="tel:0888123456" style="color:#e67e22;">Обадете се сега</a></p>
+</footer>
+
+</body>
+</html>
+a basic workflow to help you get started with Actions
+
+name: CI
+
+# Controls when the workflow will run
+on:
+  # Triggers the workflow on push or pull request events but only for the "main" branch
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+# A workflow run is made up of one or more jobs that can run sequentially or in parallel
+jobs:
+  # This workflow contains a single job called "build"
+  build:
+    # The type of runner that the job will run on
+    runs-on: ubuntu-latest
+
+    # Steps represent a sequence of tasks that will be executed as part of the job
+    steps:
+      # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
+      - uses: actions/checkout@v4
+
+      # Runs a single command using the runners shell
+      - name: Run a one-line script
+        run: echo Hello, world!
+
+      # Runs a set of commands using the runners shell
+      - name: Run a multi-line script
+        run: |
+          echo Add other actions to build,
+          echo test, and deploy your project.
